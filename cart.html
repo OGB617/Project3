@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scacle=1.0" />
+    <title>Shopping Cart | Naa Dede's Closet</title>
+    <link rel="stylesheet.css" href="cart.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h2>Naa Dede's Closet</h2>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="project index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="wishlist.html"> Wishlist</a></li>
+          <li><a href=" cart.html" class="active">Cart</a></li>
+          <li><a href="orders.html">Orders</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="page-title">
+      <h1>Shopping Cart</h1>
+      <p>Review your selected products before checkout.</p>
+    </section>
+    <section class="cart-container">
+      <div class="cart-items">
+        <div class="cart-items">
+          <img src="NDC_D2.JPG" alt="Luxury Dress" />
+          <div class="cart-details">
+            <h2>Luxury Floral Dress</h2>
+            <p>Size:Medium</p>
+            <h3>GH₵350.00</h3>
+          </div>
+          <div class="quantity">
+            <button>-</button>
+            <input type="number" value="1" min="1" />
+            <button>+</button>
+          </div>
+          <button class="remove">
+            <i class="fa-solid fa-trash"></i>
+            Remove
+          </button>
+        </div>
+        <div class="cart-item">
+          <img src="NDC_B1.JPG" alt="Handbag" />
+          <div class="cart-details">
+            <h2>Elegant Handbag</h2>
+            <h3>GH₵260.00</h3>
+          </div>
+          <div class="quantity">
+            <button>-</button>
+            <input type="number" value="1" />
+            <button>+</button>
+          </div>
+          <button class="remove">
+            <i class="fa-solid fa-trash"></i>
+            Remove
+          </button>
+        </div>
+      </div>
+      <div class="summary">
+        <h2>Order Summary</h2>
+        <hr />
+        <p>
+          Subtotal
+          <span> GH₵610.00</span>
+        </p>
+        <p>
+          Delivery fee
+          <span id="deliveryFee"> Calculated at Checkout </span>
+        </p>
+        <p>
+          Platform Service Charge
+          <span id="platformFee"> GH₵10.00 </span>
+        </p>
+        <hr />
+        <h3>
+          Estimated Total
+          <span id="estimatedTotal"> GH₵620.00 </span>
+        </h3>
+        <small>
+          *Delivery fee will be added during checkout after your delivery
+          location has been confirmed.*
+        </small>
+        <a href="shop.html" class="continue"> Continue Shopping </a>
+        <a href="checkout.html" class="checkout">
+          Continue to Secure Checkbox
+        </a>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-content">
+        <p>● 2026 Naa Dede's Closet All Rights Reserved</p>
+      </div>
+    </footer>
+    <script src="cart.js"></script>
+  </body>
+</html>
