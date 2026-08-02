@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Status |  Naa Dede's Closet</title>
+
+    <link rel="stylesheet" href="payment-status.css">
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+        <a href="project index.html">
+            <h1> Naa Dede's Closet</h1>
+        </a>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="project index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="orders.html">My Orders</a></li>
+            <li><a href="account.html">My Account</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main>
+
+<section class="payment-status-container">
+
+    <h2>Payment Status</h2>
+
+    <p>
+        Enter your Order ID to check your payment status.
+    </p>
+
+    <form action="#" method="post">
+
+        <div class="form-group">
+
+            <label for="orderID">
+                Order ID
+            </label>
+
+            <input
+                type="text"
+                id="orderID"
+                name="orderID"
+                placeholder="Example: ORD102548"
+                required>
+
+        </div>
+
+        <button type="submit">
+            Check Payment Status
+        </button>
+
+    </form>
+
+    <hr>
+
+    <div class="payment-details">
+
+        <h3>Payment Information</h3>
+
+        <p><strong>Payment Method:</strong> Mobile Money</p>
+
+        <p><strong>Payment Status:</strong>
+            <span class="pending">Pending</span>
+        </p>
+
+        <p><strong>Transaction ID:</strong> MTN 0** **** ***</p>
+
+        <p><strong>Amount Paid:</strong> GH₵ ---</p>
+
+        <p><strong>Order Number:</strong> ORD-----</p>
+
+        <p><strong>Date:</strong> --/--/----</p>
+
+    </div>
+    <hr>
+
+        <section class="payment-providers">
+
+            <h3>Supported Mobile Money Networks</h3>
+
+            <div class="provider-logos">
+
+                <div class="provider">
+                    <img src="images/payment/mtn-momo.png"
+                         alt="MTN Mobile Money Logo">
+                    <p>MTN Mobile Money</p>
+                </div>
+
+                <div class="provider">
+                    <img src="images/payment/telecel-cash.png"
+                         alt="Telecel Cash Logo">
+                    <p>Telecel Cash</p>
+                </div>
+
+                <div class="provider">
+                    <img src="images/payment/airteltigo-money.png"
+                         alt="AirtelTigo Money Logo">
+                    <p>AirtelTigo Money</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section class="status-cards">
+
+            <h3>Payment Status</h3>
+
+            <div class="status-grid">
+
+                <div class="status-card pending">
+
+                    <h4>Pending</h4>
+
+                    <p>
+                        Your payment request has been received and is
+                        awaiting confirmation.
+                    </p>
+
+                </div>
+
+                <div class="status-card success">
+
+                    <h4>Successful</h4>
+
+                    <p>
+                        Your payment has been confirmed successfully.
+                    </p>
+
+                </div>
+
+                <div class="status-card failed">
+
+                    <h4>Failed</h4>
+
+                    <p>
+                        Payment could not be completed. Please try again.
+                    </p>
+
+                </div>
+
+                <div class="status-card refunded">
+
+                    <h4>Refunded</h4>
+
+                    <p>
+                        Your payment has been refunded successfully.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section class="order-progress">
+
+            <h3>Order Progress</h3>
+
+            <ul>
+
+                <li>✓ Payment Received</li>
+
+                <li>✓ Order Confirmed</li>
+
+                <li>⏳ Preparing Your Order</li>
+
+                <li>⬜ Shipped</li>
+
+                <li>⬜ Delivered</li>
+
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <section class="customer-notification">
+
+            <h3>Customer Notifications</h3>
+
+            <p>
+                Updates about your payment and order will be sent to your
+                registered <strong>Email</strong> and
+                <strong>SMS</strong>.
+            </p>
+
+        </section>
+        <hr>
+
+        <section class="next-actions">
+
+            <h3>What Would You Like to Do?</h3>
+
+            <div class="action-buttons">
+
+                <a href="orders.html" class="btn">
+                    View My Orders
+                </a>
+
+                <a href="track-order.html" class="btn">
+                    Track Order
+                </a>
+
+                <a href="shop.html" class="btn">
+                    Continue Shopping
+                </a>
+
+                <a href="contact.html" class="btn">
+                    Contact Support
+                </a>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section class="support-information">
+
+            <h3>Need Help?</h3>
+
+            <p>
+                If your payment has been deducted but the status has not
+                changed after a reasonable time, please contact our customer
+                support team.
+            </p>
+
+            <p>
+                Kindly provide your <strong>Order ID</strong> and
+                <strong>Transaction ID</strong> when requesting assistance.
+            </p>
+
+        </section>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-content">
+
+        <p>
+            &copy; 2026 Naa Dede's Closet. All Rights Reserved.
+        </p>
+
+        <p>
+            Secure Mobile Money Payments | Fast Delivery | Easy Returns
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="payment-status.js"></script>
+
+</body>
+</html>
