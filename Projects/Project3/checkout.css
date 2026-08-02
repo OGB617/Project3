@@ -1,0 +1,180 @@
+/* ================================================
+   CHECKOUT PAGE SPECIFIC STYLES
+   ================================================ */
+
+.breadcrumb {
+  padding: var(--space-md) var(--space-2xl);
+  background: var(--bg-secondary);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.breadcrumb a {
+  color: var(--text-secondary);
+}
+
+.breadcrumb a:hover {
+  color: var(--primary);
+}
+
+.breadcrumb span::after {
+  content: '>';
+  margin: 0 var(--space-xs);
+  color: var(--text-muted);
+}
+
+.breadcrumb span:last-child::after {
+  content: '';
+}
+
+.breadcrumb span:last-child {
+  color: var(--primary);
+  font-weight: 500;
+}
+
+.page-title {
+  padding: var(--space-3xl) var(--space-2xl) var(--space-xl);
+  text-align: center;
+}
+
+.page-title h1 {
+  font-size: 2.2rem;
+  margin-bottom: var(--space-sm);
+}
+
+/* Sections */
+.Checkout-section,
+.checkout-section {
+  padding: var(--space-xl) var(--space-2xl);
+  max-width: 800px;
+  margin: 0 auto var(--space-xl);
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+}
+
+.Checkout-section h2,
+.checkout-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: var(--space-lg);
+  color: var(--primary);
+  border-bottom: 2px solid var(--border-light);
+  padding-bottom: var(--space-sm);
+}
+
+/* Forms */
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.checkout-form .form-group,
+.checkout-form .fprm-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.checkout-form label {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.checkout-form input[type="text"],
+.checkout-form input[type="email"],
+.checkout-form input[type="tel"],
+.checkout-form select,
+.checkout-form textarea {
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  background: var(--bg-primary);
+  transition: all var(--transition-fast);
+  width: 100%;
+}
+
+.checkout-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.checkout-form input:focus,
+.checkout-form select:focus,
+.checkout-form textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(139, 34, 82, 0.1);
+}
+
+.location-status {
+  font-size: 0.85rem;
+  color: var(--info);
+  margin-top: calc(var(--space-sm) * -1);
+  font-style: italic;
+}
+
+/* Delivery Charges & Policy */
+.delivery-policy p {
+  margin-bottom: var(--space-sm);
+}
+
+.delivery-fee-box {
+  background: linear-gradient(135deg, var(--warning-light), #fff);
+  border: 2px dashed var(--warning);
+  border-radius: var(--radius-md);
+  padding: var(--space-xl);
+  text-align: center;
+}
+
+.delivery-fee-box h3 {
+  color: var(--warning);
+  font-size: 1.2rem;
+  margin-bottom: var(--space-sm);
+}
+
+.delivery-fee-box p {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+/* Order Summary */
+.order-summary {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1rem;
+}
+
+.summary-row.total {
+  font-size: 1.25rem;
+  color: var(--primary);
+}
+
+.delivery-note {
+  background: var(--bg-secondary);
+  padding: var(--space-lg);
+  border-radius: var(--radius-sm);
+  border-left: 4px solid var(--primary);
+}
+
+.delivery-note h3 {
+  font-size: 1.1rem;
+  margin-bottom: var(--space-sm);
+}
+
+.delivery-note p {
+  font-size: 0.9rem;
+  margin-bottom: var(--space-xs);
+}

@@ -1,0 +1,48 @@
+/* privacy.css */
+.privacy-banner {
+  background: linear-gradient(135deg, var(--bg-dark), var(--primary-dark));
+  color: var(--text-light);
+  text-align: center;
+  padding: var(--space-4xl) var(--space-2xl);
+  margin-bottom: var(--space-3xl);
+}
+.privacy-banner h2 { color: var(--secondary); font-size: 2.5rem; }
+.privacy-banner p { color: rgba(255,255,255,0.8); }
+
+.privacy-introduction, .privacy-section, .customer-rights, .cookies-section, .policy-updates, .privacy-contact {
+  max-width: 800px;
+  margin: 0 auto var(--space-3xl);
+  padding: 0 var(--space-2xl);
+}
+
+.privacy-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-xl);
+}
+.privacy-card {
+  background: var(--bg-card);
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border-left: 4px solid var(--primary);
+}
+.privacy-card i { font-size: 2rem; color: var(--accent); margin-bottom: var(--space-md); }
+.privacy-card h2 { font-size: 1.25rem; margin-bottom: var(--space-sm); }
+.privacy-card ul { margin-left: var(--space-lg); list-style: square; color: var(--text-secondary); }
+.privacy-card li { margin-bottom: var(--space-xs); }
+
+.customer-rights, .cookies-section, .policy-updates {
+  background: var(--bg-secondary);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-md);
+}
+
+.privacy-contact {
+  text-align: center;
+  padding: var(--space-3xl) var(--space-2xl);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.privacy-contact p { margin-bottom: var(--space-xl); }

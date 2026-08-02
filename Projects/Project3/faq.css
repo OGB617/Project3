@@ -1,0 +1,79 @@
+/* faq.css */
+.faq-banner {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  color: var(--text-light);
+  text-align: center;
+  padding: var(--space-4xl) var(--space-2xl);
+  margin-bottom: var(--space-3xl);
+}
+.faq-banner h2 { color: var(--secondary); font-size: 2.5rem; }
+.faq-banner p { max-width: 600px; margin: 0 auto; color: rgba(255,255,255,0.8); }
+
+.faq-introduction, .faq-section, .faq-help, .quick-links {
+  max-width: 800px;
+  margin: 0 auto var(--space-4xl);
+  padding: 0 var(--space-2xl);
+}
+
+.faq-introduction { text-align: center; }
+
+.faq-category {
+  margin-bottom: var(--space-3xl);
+}
+.faq-category h2 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--primary);
+  border-bottom: 2px solid var(--border);
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-lg);
+  font-size: 1.5rem;
+}
+.faq-item {
+  background: var(--bg-card);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-md);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-fast);
+}
+.faq-item:hover { box-shadow: var(--shadow-md); }
+.faq-item h3 { font-size: 1.1rem; color: var(--text-primary); margin-bottom: var(--space-sm); }
+.faq-item p { margin: 0; color: var(--text-secondary); }
+
+.faq-help {
+  text-align: center;
+  background: var(--bg-secondary);
+  padding: var(--space-3xl) var(--space-2xl);
+  border-radius: var(--radius-lg);
+}
+.faq-help p { max-width: 500px; margin: 0 auto var(--space-xl); }
+
+.quick-links { text-align: center; }
+.links-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  justify-content: center;
+  margin-top: var(--space-lg);
+}
+.links-container a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-lg);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  color: var(--text-primary);
+  font-weight: 500;
+  transition: all var(--transition-fast);
+}
+.links-container a:hover {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}

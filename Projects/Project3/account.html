@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Account | StyleHub</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="account.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header class="main-header">
+      <div class="logo">
+        <a href="project index.html">
+          <h>Naa Dede's Closet </h>
+        </a>
+      </div>
+
+      <nav class="navbar">
+        <a href="project index.html">Home</a>
+
+        <a href="shop.html">Shop</a>
+
+        <a href="wishlist.html">
+          <i class="fa-solid fa-heart"></i>
+          Wishlist
+        </a>
+
+        <a href="cart.html">
+          <i class="fa-solid fa-cart-shopping"></i>
+          Cart
+        </a>
+
+        <a href="account.html" class="active">
+          <i class="fa-solid fa-user"></i>
+          My Account
+        </a>
+      </nav>
+    </header>
+
+    <section class="page-title">
+      <h2>My Account</h2>
+
+      <p>
+        Welcome back! Manage your profile, orders, returns and account settings
+        from one place.
+      </p>
+    </section>
+
+    <section class="account-summary">
+      <div class="profile-card">
+        <div class="profile-image">
+          <i class="fa-solid fa-user-circle fa-6x"></i>
+        </div>
+
+        <div class="profile-info">
+          <h3>Customer Name</h3>
+
+          <p>Email: customer@email.com</p>
+
+          <p>Phone: +233 XX XXX XXXX</p>
+
+          <p>Member Since: 2026</p>
+        </div>
+      </div>
+    </section>
+    <section class="account-dashboard">
+      <div class="dashboard-grid">
+        <div class="dashboard-card">
+          <i class="fa-solid fa-box fa-3x"></i>
+
+          <h3>My Orders</h3>
+
+          <p>
+            View all your previous and current orders, including delivery
+            progress.
+          </p>
+
+          <a href="order.html" class="dashboard-btn"> View Orders </a>
+        </div>
+
+        <div class="dashboard-card">
+          <i class="fa-solid fa-heart fa-3x"></i>
+
+          <h3>Wishlist</h3>
+
+          <p>View and manage the products you have saved for later.</p>
+
+          <a href="wishlist.html" class="dashboard-btn"> Open Wishlist </a>
+        </div>
+
+        <div class="dashboard-card">
+          <i class="fa-solid fa-rotate-left fa-3x"></i>
+
+          <h3>Returns</h3>
+
+          <p>
+            Submit a return request or check the status of an existing request.
+          </p>
+
+          <a href="return.html" class="dashboard-btn"> Manage Returns </a>
+        </div>
+
+        <div class="dashboard-card">
+          <i class="fa-solid fa-location-dot fa-3x"></i>
+
+          <h3>Delivery Address</h3>
+
+          <p>Update your preferred delivery location and contact details.</p>
+
+          <a href="checkout.html" class="dashboard-btn"> Update Address </a>
+        </div>
+
+        <div class="dashboard-card">
+          <i class="fa-solid fa-bell fa-3x"></i>
+
+          <h3>Notifications</h3>
+
+          <p>
+            View order updates and important service notifications sent via
+            Email and SMS.
+          </p>
+
+          <a href="#" class="dashboard-btn"> View Notifications </a>
+        </div>
+
+        <div class="dashboard-card">
+          <i class="fa-solid fa-gear fa-3x"></i>
+
+          <h3>Account Settings</h3>
+
+          <p>
+            Update your profile information, password and account preferences.
+          </p>
+
+          <a href="#" class="dashboard-btn"> Manage Settings </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="account-stats">
+      <div class="stat-box">
+        <h3>Orders</h3>
+
+        <span>0</span>
+      </div>
+
+      <div class="stat-box">
+        <h3>Wishlist</h3>
+
+        <span>0</span>
+      </div>
+
+      <div class="stat-box">
+        <h3>Returns</h3>
+
+        <span>0</span>
+      </div>
+
+      <div class="stat-box">
+        <h3>Reward Points</h3>
+
+        <span>0</span>
+      </div>
+    </section>
+    <section class="recent-orders">
+      <h2>Recent Orders</h2>
+
+      <table class="orders-table">
+        <thead>
+          <tr>
+            <th>Order ID</th>
+            <th>Date</th>
+            <th>Items</th>
+            <th>Status</th>
+            <th>Amount (GH₵)</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>#000001</td>
+            <td>--/--/----</td>
+            <td>0</td>
+            <td>Awaiting Orders</td>
+            <td>0.00</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="customer-support">
+      <h2>Need Assistance?</h2>
+
+      <p>
+        Our customer support team is ready to assist you with orders,
+        deliveries, payments and product returns.
+      </p>
+
+      <div class="support-buttons">
+        <a href="contact.html" class="support-btn"> Contact Support </a>
+
+        <a href="faq.html" class="support-btn"> Frequently Asked Questions </a>
+      </div>
+    </section>
+
+    <section class="logout-section">
+      <a href="login.html" class="logout-btn">
+        <i class="fa-solid fa-right-from-bracket"></i>
+
+        Logout
+      </a>
+    </section>
+
+    <footer class="main-footer">
+      <div class="footer-content">
+        <h3>Naa Dede's Closet</h3>
+
+        <p>
+          Your trusted online destination for stylish ladies' fashion. Shop
+          confidently with secure Mobile Money payments and reliable delivery.
+        </p>
+
+        <p>&copy; 2026 Naa Dede's Closet. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="account.js"></script>
+  </body>
+</html>

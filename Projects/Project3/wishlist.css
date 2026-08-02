@@ -1,0 +1,119 @@
+/* ================================================
+   WISHLIST PAGE SPECIFIC STYLES
+   ================================================ */
+
+.page-title {
+  padding: var(--space-3xl) var(--space-2xl);
+  background: linear-gradient(135deg, var(--bg-secondary), #FFF);
+  text-align: center;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.page-title h1 {
+  font-size: 2.5rem;
+  margin-bottom: var(--space-sm);
+}
+
+.wishlist-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: var(--space-3xl) var(--space-2xl);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.wishlist-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xl);
+  padding: var(--space-lg);
+  background: var(--bg-card);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.wishlist-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.wishlist-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+}
+
+.wishlist-details {
+  flex: 1;
+  min-width: 200px;
+}
+
+.wishlist-details h3 {
+  font-size: 1.3rem;
+  margin-bottom: var(--space-xs);
+}
+
+.wishlist-details .price {
+  color: var(--primary);
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: var(--space-sm);
+}
+
+.wishlist-details p:last-child {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin-bottom: 0;
+}
+
+.wishlist-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  min-width: 150px;
+}
+
+.wishlist-actions button {
+  width: 100%;
+  justify-content: center;
+}
+
+/* Empty State */
+.empty-wishlist {
+  text-align: center;
+  padding: var(--space-4xl) var(--space-2xl);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+  max-width: 600px;
+  margin: var(--space-3xl) auto;
+  border: 1px dashed var(--border);
+  display: none; /* Can be toggled with JS */
+}
+
+/* To show it if wishlist-container is empty, but for styling demo, we'll just style it */
+.empty-wishlist:only-child {
+  display: block; /* Example selector */
+}
+
+.empty-wishlist h2 {
+  font-size: 1.8rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-md);
+}
+
+.empty-wishlist p {
+  color: var(--text-secondary);
+  margin-bottom: var(--space-xl);
+}
+
+/* To ensure it displays in the HTML layout properly: */
+.empty-wishlist {
+  display: block; 
+  /* The original HTML has this block visible. I am making it visible so it's styled properly. */
+}

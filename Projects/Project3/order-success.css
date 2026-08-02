@@ -1,0 +1,185 @@
+/* ================================================
+   ORDER SUCCESS PAGE
+   ================================================ */
+
+.order-success-container {
+  max-width: 800px;
+  margin: var(--space-3xl) auto;
+  padding: var(--space-2xl);
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  text-align: center;
+}
+
+.order-success-container section {
+  text-align: left;
+}
+
+/* Success Message */
+.success-message {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: var(--success);
+  color: white;
+  font-size: 3rem;
+  line-height: 80px;
+  border-radius: 50%;
+  margin: 0 auto var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(46, 125, 79, 0.2);
+}
+
+.success-message h2 {
+  color: var(--primary);
+  font-size: 2.2rem;
+  margin-bottom: var(--space-sm);
+}
+
+.success-message p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-bottom: var(--space-xs);
+}
+
+hr {
+  margin: var(--space-xl) 0;
+  border-top: 1px solid var(--border);
+}
+
+section h3 {
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-lg);
+}
+
+/* Common Info Layout */
+.order-summary p,
+.delivery-summary p,
+.customer-note p,
+.support-section p {
+  margin-bottom: var(--space-sm);
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.order-summary strong,
+.delivery-summary strong {
+  color: var(--text-primary);
+  margin-right: var(--space-xs);
+  display: inline-block;
+  min-width: 150px;
+}
+
+.paid {
+  background: var(--success-light);
+  color: var(--success);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Ordered Items */
+.item {
+  display: flex;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  padding: var(--space-md);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+.item:last-child {
+  margin-bottom: 0;
+}
+
+.item img {
+  width: 100px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.item-details h4 {
+  font-size: 1.1rem;
+  color: var(--primary);
+  margin-bottom: var(--space-xs);
+}
+
+.item-details p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+/* Order Progress Tracker */
+.order-progress ul {
+  list-style: none;
+  padding: 0;
+}
+
+.order-progress li {
+  margin-bottom: var(--space-md);
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.order-progress li:nth-child(1),
+.order-progress li:nth-child(2) {
+  color: var(--success);
+  font-weight: 500;
+}
+
+.order-progress li:nth-child(3) {
+  color: var(--warning);
+  font-weight: 500;
+}
+
+/* Action Buttons */
+.next-steps .action-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.next-steps .btn {
+  width: 100%;
+}
+
+.support-section {
+  text-align: center;
+}
+
+.support-section .btn {
+  margin-top: var(--space-md);
+}
+
+@media (max-width: 600px) {
+  .item {
+    flex-direction: column;
+  }
+  
+  .item img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .order-summary strong,
+  .delivery-summary strong {
+    display: block;
+    margin-bottom: 4px;
+  }
+}

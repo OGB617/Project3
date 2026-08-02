@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, inital-scale=1.0" />
+    <title>Checkout | Naa Dede's Closet</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="checkout.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h2>Naa Dede's Closet</h2>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="project index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+          <li><a href="cart.html">Cart</a></li>
+          <li><a href="order.html">Oredrs</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="order.html">oredrs</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="breadcrumb">
+      <a href="project index.html">Home</a>
+      <span></span>
+      <a href="cart.html">Cart</a>
+      <span></span>
+      <span> Checkout</span>
+    </section>
+    <section class="page-title">
+      <h1>Checkout</h1>
+      <p>Complete your order by filling in your delivery details.</p>
+    </section>
+    <section class="Checkout-section">
+      <h2>Billing Information</h2>
+      <form class="checkout-form">
+        <div class="form-group">
+          <label for="Full Name">Full Name</label>
+          <input
+            type="text"
+            id="fullname"
+            placeholder="Enter your full name"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email address"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="e.g 024*****10" required />
+        </div>
+      </form>
+    </section>
+    <scetion class="Checkout-section">
+      <h2>Delivery Information</h2>
+      <form class="checkout-form">
+        <div class="form-group">
+          <label for="region">Region</label>
+          <select id="region" required>
+            <option>Greater Accra</option>
+            <option>Central</option>
+            <option>Eastern</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="city">Town /City</label>
+          <select id="city">
+            <option><Select Town / City </option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="address"> Delivery Address </label>
+          <textarea
+            id="address"
+            row="4"
+            placeholder="House Number,Street Name, Area...."
+            required>
+          </textarea>
+        </div>
+        <div class="form-group">
+            <label>
+                Automatic Location Detection
+            </label>
+            <button type="button" id="locationButton" class="location-btn">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                Use My Current Location
+            </button>
+            <small>
+                Recommended for faster and more accurate delivery fee calculation.
+            </small>
+        </div>
+        <div id="locationStatus" class="location-status">
+            Waiting for location......
+        </div>
+        <div class="form-group">
+          <label for="landmark"> Nearest Landmark </label>
+          <input type="text" id="landmark" placeholder="Nearest landmark" />
+        </div>
+        <div class="fprm-group">
+          <label for="gps"> GPS Address </label>
+          <input type="text" id="gps" placeholder="e.g. GA-123-4567" />
+          <input type="text" id="distance" readonly placeholder="Distance will appear here">
+        </div>
+      </form>
+    </scetion>
+    <section class="Checkout-section">
+      <h2>Delivery Charges</h2>
+      <div class="delivery-policy">
+        <p>
+          Customers within the same city as our store pay a
+          <strong> fixed delivery fee of GH₵25.00.</strong>
+        </p>
+        <p>
+          Customers outside the business city but within Greater Accra, Eastern
+          and Cenral Regions pay
+          <strong>
+            GH₵25.00 + GH₵1.00 for every additional 300 metres delivery covers.
+          </strong>
+        </p>
+        <p>
+          Delivery charges are calculated automatically after your delivery
+          address is confirmed.
+        </p>
+      </div>
+    </section>
+    <section class="checkout-section">
+      <h2>Estimated Delivery Fee</h2>
+      <div class="delivery-fee-box"> 
+        <h3>
+          Estimated Delivery Fee
+        </h3>
+        <p id="deliveryFee">
+            Waiting for your location.....
+        </p>
+      </div>
+    </section>
+    <section class="checkout-section">
+      <h2>Order Summary</h2>
+      <div class="order-summary">
+        <div class="summary-row">
+          <span> Products Total </span>
+          <span id="subtotal"> GH₵610.00 </span>
+        </div>
+        <div class="summary-row">
+          <span id="deliveryFeeSummary">Waiting.... </span>
+        </div>
+        <div class="summary-row">
+          <span>Platform Service Charge</span>
+          <span> GH₵10.00 </span>
+        </div>
+        <hr />
+        <div class="summary-row total">
+          <strong> Grand Total</strong>
+          <strong id="grandTotal"> GH₵620.00 </strong>
+        </div>
+      </div>
+    </section>
+    <section class="checkout-section">
+      <label>
+        <input type="checkbox" required />
+        I have read and agree to the Terms & Coditions and Privacy Policy.
+      </label>
+    </section>
+    <section class="checkout-section">
+      <a href="payment.html" class="payment-btn">
+        Proceed to Mobile Money Payment
+      </a>
+    </section>
+    <section class="checkout-section">
+      <div class="delivery-note">
+        <h3>Delivery Policy</h3>
+        <p>
+          ✓ Same city as our business:
+          <strong>GH₵25.00 fixed.</strong>
+        </p>
+        <p>
+          ✓ Outside our city but within Greater Accra, Eastern or Central
+          Region;
+          <strong> GH₵25.00 + GH₵1.00 for every additional 300 metres. </strong>
+        </p>
+        <p>✓ Delivery charges are calculated automatically before payment.</p>
+      </div>
+    </section>
+    <footer>
+      <div class="footer-content">
+        <p>● 2026 Naa Dede's Closet. All Rights Reserved.</p>
+      </div>
+    </footer>
+    <script src="checkout.js"></script>
+  </body>
+</html>

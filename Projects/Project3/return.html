@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return Request | Naa Dede's Closet</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="return.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+
+<header class="header">
+
+    <div class="logo">
+        <h2>Naa Dede's Closet</h2>
+    </div>
+
+    <nav class="navbar">
+
+        <ul>
+
+            <li><a href="project index.html">Home</a></li>
+
+            <li><a href="shop.html">Shop</a></li>
+
+            <li><a href="cart.html">Cart</a></li>
+
+            <li><a href="wishlist.html">Wishlist</a></li>
+
+            <li><a href="checkout.html">Checkout</a></li>
+
+            <li><a href="return.html" class="active">Returns</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+<section class="page-title">
+
+    <h1>Product Return Request</h1>
+
+    <p>
+        We are committed to customer satisfaction.
+        If your order qualifies for a return or exchange,
+        kindly complete the form below.
+    </p>
+
+</section>
+
+<section class="return-policy">
+
+    <h2>Return Policy</h2>
+
+    <ul>
+
+        <li>Returns must be requested within 7 days after delivery.</li>
+
+        <li>Items must be unused, unwashed and in their original condition.</li>
+
+        <li>Original tags must still be attached.</li>
+
+        <li>Items damaged by customers cannot be returned.</li>
+
+        <li>After approval, further instructions will be sent through Email and SMS.</li>
+
+    </ul>
+
+</section>
+
+<section class="return-form-section">
+
+<h2>Customer Information</h2>
+
+<form action="#" method="post">
+<div class="form-group">
+
+<label for="fullname">
+Full Name
+</label>
+
+<input
+type="text"
+id="fullname"
+name="fullname"
+placeholder="Enter your full name"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label for="email">
+
+Email Address
+
+</label>
+
+<input
+type="email"
+id="email"
+name="email"
+placeholder="Enter your email"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label for="phone">
+
+Mobile Number
+
+</label>
+
+<input
+type="tel"
+id="phone"
+name="phone"
+placeholder="Enter your mobile number"
+required>
+
+</div>
+
+<div class="form-group">
+
+<label for="orderNumber">
+
+Order Number
+
+</label>
+
+<input
+type="text"
+id="orderNumber"
+name="orderNumber"
+placeholder="Example: ORD-100245"
+required>
+
+</div>
+
+<div class="return-section">
+
+    <h2>Product Information</h2>
+
+    <div class="form-row">
+
+        <div class="form-group">
+            <label for="orderNumber">
+                Order Number <span class="required">*</span>
+            </label>
+            <input
+                type="text"
+                id="orderNumber"
+                name="orderNumber"
+                placeholder="Enter your order number"
+                required>
+        </div>
+
+        <div class="form-group">
+            <label for="productName">
+                Product Name <span class="required">*</span>
+            </label>
+            <input
+                type="text"
+                id="productName"
+                name="productName"
+                placeholder="Enter product name"
+                required>
+        </div>
+
+    </div>
+
+    <div class="form-row">
+
+        <div class="form-group">
+            <label for="productCode">
+                Product Code / SKU
+            </label>
+            <input
+                type="text"
+                id="productCode"
+                name="productCode"
+                placeholder="Optional">
+        </div>
+
+        <div class="form-group">
+            <label for="quantity">
+                Quantity to Return
+            </label>
+            <input
+                type="number"
+                id="quantity"
+                name="quantity"
+                min="1"
+                value="1">
+        </div>
+
+    </div>
+
+</div>
+
+<div class="return-section">
+
+    <h2>Return Details</h2>
+
+    <div class="form-group">
+
+        <label for="returnReason">
+            Reason for Return
+            <span class="required">*</span>
+        </label>
+
+        <select
+            id="returnReason"
+            name="returnReason"
+            required>
+
+            <option value="">-- Select a Reason --</option>
+
+            <option value="wrong-size">
+                Wrong Size
+            </option>
+
+            <option value="wrong-item">
+                Wrong Item Received
+            </option>
+
+            <option value="damaged">
+                Damaged Product
+            </option>
+
+            <option value="defective">
+                Defective Item
+            </option>
+
+            <option value="not-as-described">
+                Product Not as Described
+            </option>
+
+            <option value="changed-mind">
+                Changed My Mind
+            </option>
+
+            <option value="other">
+                Other
+            </option>
+
+        </select>
+
+    </div>
+
+
+    <div class="form-group">
+
+        <label for="returnDescription">
+            Explain the Problem
+            <span class="required">*</span>
+        </label>
+
+        <textarea
+            id="returnDescription"
+            name="returnDescription"
+            rows="6"
+            placeholder="Please describe the issue in detail..."
+            required></textarea>
+
+    </div>
+
+</div>
+<div class="return-section">
+
+    <h2>Evidence Upload</h2>
+
+    <p class="section-note">
+        If your item is damaged, defective, or incorrect, you may upload
+        clear photos to help us process your request faster.
+    </p>
+
+    <div class="form-group">
+
+        <label for="productImages">
+            Upload Photos (Optional)
+        </label>
+
+        <input
+            type="file"
+            id="productImages"
+            name="productImages"
+            accept=".jpg,.jpeg,.png"
+            multiple>
+
+        <small>
+            Accepted formats: JPG, JPEG and PNG. Maximum of 5 images.
+        </small>
+
+    </div>
+
+</div>
+
+<div class="return-section">
+
+    <h2>Refund Information</h2>
+
+    <div class="form-group">
+
+        <label for="refundMethod">
+            Refund Method
+        </label>
+
+        <input
+            type="text"
+            id="refundMethod"
+            name="refundMethod"
+            value="Mobile Money"
+            readonly>
+
+    </div>
+
+    <div class="form-row">
+
+        <div class="form-group">
+
+            <label for="network">
+                Mobile Money Network
+                <span class="required">*</span>
+            </label>
+
+            <select
+                id="network"
+                name="network"
+                required>
+
+                <option value="">Select Network</option>
+
+                <option value="MTN">
+                    MTN Mobile Money
+                </option>
+
+                <option value="Telecel">
+                    Telecel Cash
+                </option>
+
+                <option value="AirtelTigo">
+                    AirtelTigo Money
+                </option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label for="refundNumber">
+                Mobile Money Number
+                <span class="required">*</span>
+            </label>
+
+            <input
+                type="tel"
+                id="refundNumber"
+                name="refundNumber"
+                placeholder="e.g. 0241234567"
+                required>
+
+        </div>
+
+    </div>
+
+    <div class="form-group">
+
+        <label for="accountName">
+            Registered Mobile Money Name
+        </label>
+
+        <input
+            type="text"
+            id="accountName"
+            name="accountName"
+            placeholder="Name registered on the Mobile Money account">
+
+    </div>
+
+</div>
+
+<div class="return-section">
+
+    <h2>Declaration</h2>
+
+    <div class="checkbox-group">
+
+        <input
+            type="checkbox"
+            id="agreement"
+            name="agreement"
+            required>
+
+        <label for="agreement">
+
+            I confirm that the information provided is accurate and
+            understand that my return request is subject to review
+            according to the store's Return Policy.
+
+        </label>
+
+    </div>
+
+</div>
+
+<div class="button-group">
+
+    <button
+        type="reset"
+        class="btn btn-secondary">
+
+        Clear Form
+
+    </button>
+
+    <button
+        type="submit"
+        class="btn btn-primary">
+
+        Submit Return Request
+
+    </button>
+
+</div>
+
+<div
+    id="returnMessage"
+    class="return-message">
+
+</div>
+
+<section class="refund-section">
+
+    <h2>Refund Details</h2>
+    <p>
+        If your return is approved and you requested a refund, the amount
+        will be sent to your Mobile Money account.
+    </p>
+
+    <div class="form-group">
+        <label for="network">Mobile Money Network</label>
+        <select id="network" name="network">
+            <option value="">Select Network</option>
+            <option>MTN Mobile Money</option>
+            <option>Telecel Cash</option>
+            <option>AirtelTigo Money</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="momoNumber">Mobile Money Number</label>
+        <input
+            type="tel"
+            id="momoNumber"
+            name="momoNumber"
+            placeholder="e.g. 024XXXXXXX">
+    </div>
+
+    <div class="form-group">
+        <label for="accountName">Account Name</label>
+        <input
+            type="text"
+            id="accountName"
+            name="accountName"
+            placeholder="Registered Mobile Money Name">
+    </div>
+
+</section>
+<section class="comments-section">
+
+    <h2>Additional Information</h2>
+
+    <textarea
+        name="comments"
+        rows="6"
+        placeholder="Provide any additional information that may help us process your request..."></textarea>
+
+</section>
+
+<section class="agreement-section">
+
+    <label>
+
+        <input
+            type="checkbox"
+            required>
+
+        I confirm that all information provided is accurate.
+        I have read and agree to the Return & Refund Policy.
+
+    </label>
+
+</section>
+
+<div class="button-group">
+
+    <button type="submit" class="submit-btn">
+        Submit Return Request
+    </button>
+
+    <button type="reset" class="reset-btn">
+        Clear Form
+    </button>
+
+    <a href="order.html" class="back-btn">
+        Back to Orders
+    </a>
+
+</div>
+
+<div class="success-message">
+
+    <h3>Return Request Submitted Successfully</h3>
+
+    <p>
+
+        Thank you for contacting us.
+
+        Your request has been received.
+
+        Our customer support team will review it and contact you.
+
+    </p>
+
+    <p>
+
+        You will receive updates through
+        <strong>Email</strong> and
+        <strong>SMS</strong>.
+
+    </p>
+
+</div>
+
+<section class="return-status">
+
+    <h2>Track Your Return</h2>
+
+    <div class="status-box">
+
+        <div class="status-item">
+            ✓ Request Received
+        </div>
+
+        <div class="status-item">
+            ⏳ Under Review
+        </div>
+
+        <div class="status-item">
+            ✔ Approved
+        </div>
+
+        <div class="status-item">
+            ✖ Rejected
+        </div>
+
+        <div class="status-item">
+            💰 Refund Sent
+        </div>
+
+        <div class="status-item">
+            📦 Exchange Shipped
+        </div>
+
+    </div>
+
+</section>
+
+<section class="faq-section">
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>How many days do I have to return an item?</h3>
+
+<p>
+Returns are accepted within the approved return period stated in our Return Policy.
+</p>
+
+<h3>Will delivery charges be refunded?</h3>
+
+<p>
+Delivery charges are normally non-refundable unless the return is due to our mistake.
+</p>
+
+<h3>How long does it take to receive my refund?</h3>
+
+<p>
+Approved refunds are usually processed within a few business days after inspection of the returned item.
+</p>
+
+<h3>Can I exchange for another size?</h3>
+
+<p>
+Yes, provided the requested size is available in stock.
+</p>
+
+</section>
+
+<section class="support-section">
+
+<h2>Need Help?</h2>
+
+<p>
+
+Our Customer Care Team is always ready to assist you.
+
+</p>
+
+<p>
+
+Email:
+support@naadedescloset.com
+
+</p>
+
+<p>
+
+SMS Support:
+Available during working hours.
+
+</p>
+
+<p>
+
+Business Hours
+
+Monday – Saturday
+
+8:00 AM – 6:00 PM
+
+</p>
+
+</section>
+
+
+<section class="reference-section">
+
+    <h2>Return Reference</h2>
+
+    <div class="reference-box">
+
+        <label>Return Request ID</label>
+
+        <input
+            type="text"
+            id="returnID"
+            value="Will be generated automatically after submission"
+            readonly>
+
+    </div>
+
+</section>
+
+
+<section class="timeline-section">
+
+    <h2>What Happens Next?</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-step">
+            <span>1</span>
+            <h4>Submit Request</h4>
+            <p>Complete and submit the return form.</p>
+        </div>
+
+        <div class="timeline-step">
+            <span>2</span>
+            <h4>Review</h4>
+            <p>Our team reviews your request.</p>
+        </div>
+
+        <div class="timeline-step">
+            <span>3</span>
+            <h4>Approval</h4>
+            <p>You'll receive approval or rejection by Email and SMS.</p>
+        </div>
+
+        <div class="timeline-step">
+            <span>4</span>
+            <h4>Refund / Exchange</h4>
+            <p>Your refund is processed or your replacement is shipped.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="notice-section">
+
+<h2>Important Notice</h2>
+
+<ul>
+
+<li>Please keep your original receipt until your return is completed.</li>
+
+<li>Items must be clean and in their original condition unless damaged during delivery.</li>
+
+<li>Refunds are made only through the Mobile Money account provided.</li>
+
+<li>Shipping costs may not be refundable except where the error was ours.</li>
+
+<li>Processing times may vary during holidays and promotional periods.</li>
+
+</ul>
+
+</section>
+
+
+
+
+<section class="security-section">
+
+<h2>Your Information is Safe</h2>
+
+<p>
+
+Your personal information is securely handled and is used only for processing your return request.
+
+</p>
+
+</section>
+<footer>
+
+<p>
+
+© 2026 Naa Dede's Closet.
+
+All Rights Reserved.
+
+</p>
+
+</footer>
+<script src="return.js">
+</script>
+</body>
+</html>

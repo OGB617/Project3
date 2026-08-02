@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Edit Profile | Naa Dede's Closet</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="edit-profile.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <a href="project index.html">
+          <h1>Naa Dede's Closet</h1>
+        </a>
+      </div>
+
+      <nav>
+        <ul>
+          <li>
+            <a href="project index.html">Home</a>
+          </li>
+
+          <li>
+            <a href="shop.html">Shop</a>
+          </li>
+
+          <li>
+            <a href="cart.html">Cart</a>
+          </li>
+
+          <li>
+            <a href="order.html">My Orders</a>
+          </li>
+
+          <li>
+            <a href="profile.html">My Profile</a>
+          </li>
+
+          <li>
+            <a href="help-center.html">Help Center</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="edit-profile-container">
+        <div class="page-header">
+          <h2>Edit Profile</h2>
+
+          <p>
+            Update your personal details and keep your account information
+            accurate.
+          </p>
+        </div>
+
+        <hr />
+
+        <section class="profile-picture-edit">
+          <h3>Profile Picture</h3>
+
+          <img src="images/profile/default-user.png" alt="Profile Picture" />
+
+          <br />
+
+          <button type="button">Upload New Picture</button>
+        </section>
+
+        <hr />
+
+        <form action="#" method="post" class="edit-profile-form">
+          <h3>Personal Information</h3>
+
+          <div class="form-group">
+            <label for="fullname"> Full Name </label>
+
+            <input
+              type="text"
+              id="fullname"
+              name="fullname"
+              placeholder="Enter full name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="email"> Email Address </label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Enter email address"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="phone"> Phone Number </label>
+
+            <input
+              type="tel"
+              id="phone"
+              name="phone"
+              placeholder="Enter phone number"
+              required
+            />
+          </div>
+          <hr />
+
+          <section class="delivery-address-edit">
+            <h3>Delivery Address</h3>
+
+            <div class="form-group">
+              <label for="region"> Region </label>
+
+              <select id="region" name="region">
+                <option value="">Select Region</option>
+
+                <option value="greater-accra">Greater Accra</option>
+
+                <option value="eastern">Eastern Region</option>
+
+                <option value="central">Central Region</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="city"> City </label>
+
+              <select id="city" name="city">
+                <option value="">Select City</option>
+
+                <option value="accra">Accra</option>
+
+                <option value="koforidua">Koforidua</option>
+
+                <option value="cape-coast">Cape Coast</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="address"> Full Address </label>
+
+              <textarea
+                id="address"
+                name="address"
+                placeholder="Enter delivery address"
+              ></textarea>
+            </div>
+          </section>
+
+          <hr />
+
+          <section class="notification-preferences">
+            <h3>Notification Preferences</h3>
+
+            <div class="checkbox-group">
+              <label>
+                <input type="checkbox" name="email-notification" checked />
+
+                Receive updates through Email
+              </label>
+            </div>
+
+            <div class="checkbox-group">
+              <label>
+                <input type="checkbox" name="sms-notification" checked />
+
+                Receive updates through SMS
+              </label>
+            </div>
+          </section>
+
+          <hr />
+
+          <section class="account-preferences">
+            <h3>Account Preferences</h3>
+
+            <p>
+              Preferred Payment Method:
+              <strong>Mobile Money</strong>
+            </p>
+
+            <p>
+              Store Category:
+              <strong>Ladies Wear</strong>
+            </p>
+          </section>
+
+          <hr />
+
+          <button type="submit">Save Changes</button>
+        </form>
+        <hr />
+
+        <section class="update-status">
+          <h3>Profile Update Status</h3>
+
+          <div class="message success-message">
+            <p>Your profile information has been updated successfully.</p>
+          </div>
+
+          <div class="message error-message">
+            <p>
+              Profile update failed. Please check your information and try
+              again.
+            </p>
+          </div>
+        </section>
+
+        <hr />
+
+        <section class="security-shortcuts">
+          <h3>Account Security</h3>
+
+          <div class="action-buttons">
+            <a href="change-password.html" class="btn"> Change Password </a>
+
+            <a href="forgot password.html" class="btn"> Reset Password </a>
+          </div>
+        </section>
+
+        <hr />
+
+        <section class="profile-navigation">
+          <h3>Continue</h3>
+
+          <div class="action-buttons">
+            <a href="profile.html" class="btn"> Back to Profile </a>
+
+            <a href="account.html" class="btn"> Account Settings </a>
+
+            <a href="help-center.html" class="btn"> Help Center </a>
+          </div>
+        </section>
+
+        <hr />
+
+        <section class="support-section">
+          <h3>Need Assistance?</h3>
+
+          <p>
+            If you experience problems updating your profile information, please
+            contact our support team.
+          </p>
+
+          <p>
+            Keep your registered email and phone number updated to receive order
+            and service notifications.
+          </p>
+        </section>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2026 Naa Dede's Closet. All Rights Reserved.</p>
+
+        <p>
+          Secure Account Management | Mobile Money Payments | Reliable Delivery
+        </p>
+      </div>
+    </footer>
+
+    <script src="edit-profile.js"></script>
+  </body>
+</html>

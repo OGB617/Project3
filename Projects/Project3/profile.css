@@ -1,0 +1,113 @@
+/* profile.css */
+.profile-container {
+  max-width: 800px;
+  margin: var(--space-4xl) auto;
+  padding: var(--space-3xl);
+  background: var(--bg-card);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-light);
+}
+
+.profile-header {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.profile-header p {
+  color: var(--text-secondary);
+}
+
+.profile-container h3 {
+  color: var(--primary);
+  margin-bottom: var(--space-md);
+  font-size: 1.2rem;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  background: var(--bg-secondary);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+}
+
+@media (min-width: 600px) {
+  .profile-card {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+
+.profile-picture {
+  text-align: center;
+}
+
+.profile-picture img {
+  width: 100px;
+  height: 100px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  margin-bottom: var(--space-sm);
+  border: 2px solid var(--primary-light);
+}
+
+.profile-picture button {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+  border-radius: var(--radius-sm);
+  padding: 0.3rem 0.8rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.profile-picture button:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+.customer-details p,
+.delivery-address p,
+.account-activity p {
+  margin-bottom: var(--space-sm);
+}
+
+.customer-details strong,
+.delivery-address strong,
+.account-activity strong {
+  color: var(--text-primary);
+  margin-right: var(--space-xs);
+}
+
+.profile-form {
+  margin-bottom: var(--space-xl);
+}
+
+.preferences ul {
+  list-style: disc;
+  padding-left: var(--space-lg);
+  color: var(--text-secondary);
+}
+
+.preferences li {
+  margin-bottom: var(--space-sm);
+}
+
+.action-buttons {
+  display: flex;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.profile-container hr {
+  margin: var(--space-2xl) 0;
+  border-top: 1px solid var(--border-light);
+}
+
+.logout-section p {
+  margin-bottom: var(--space-md);
+  color: var(--text-secondary);
+}

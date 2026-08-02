@@ -1,0 +1,94 @@
+/* about.css */
+.about-banner {
+  background: linear-gradient(135deg, var(--bg-dark), var(--primary-dark));
+  color: var(--text-light);
+  text-align: center;
+  padding: var(--space-4xl) var(--space-2xl);
+  margin-bottom: var(--space-3xl);
+}
+.about-banner h2 { color: var(--secondary); font-size: 2.5rem; }
+.about-banner p { color: rgba(255,255,255,0.8); font-size: 1.1rem; max-width: 600px; margin: 0 auto; }
+
+.brand-introduction, .mission-vision, .our-values, .why-us, .service-highlight, .customer-promise {
+  max-width: var(--max-width);
+  margin: 0 auto var(--space-4xl);
+  padding: 0 var(--space-2xl);
+}
+
+.brand-introduction { text-align: center; }
+.brand-introduction h2 { color: var(--primary); }
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-xl);
+}
+.mission-box, .vision-box {
+  background: var(--bg-card);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  border-top: 4px solid var(--primary);
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+}
+.mission-box:hover, .vision-box:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+.mission-box i, .vision-box i { font-size: 2.5rem; color: var(--secondary); margin-bottom: var(--space-md); }
+
+.our-values { text-align: center; }
+.our-values h2 { margin-bottom: var(--space-2xl); }
+.values-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-xl);
+}
+.value-card {
+  padding: var(--space-xl);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  text-align: center;
+  transition: background var(--transition-fast);
+}
+.value-card:hover { background: var(--bg-card); box-shadow: var(--shadow-sm); }
+.value-card i { font-size: 2rem; color: var(--primary); margin-bottom: var(--space-sm); }
+
+.why-us { background: var(--bg-secondary); padding: var(--space-3xl) var(--space-2xl); border-radius: var(--radius-lg); text-align: center; }
+.why-us h2 { margin-bottom: var(--space-xl); }
+.why-us ul {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+.why-us li { display: flex; align-items: center; gap: var(--space-md); font-size: 1.1rem; }
+.why-us li i { color: var(--success); font-size: 1.2rem; }
+
+.service-highlight { text-align: center; }
+.service-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-xl);
+  margin-top: var(--space-xl);
+}
+.service-card {
+  padding: var(--space-xl);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition-fast);
+}
+.service-card:hover { border-color: var(--primary); }
+.service-card i { font-size: 2rem; color: var(--accent); margin-bottom: var(--space-md); }
+
+.customer-promise {
+  text-align: center;
+  background: linear-gradient(135deg, var(--bg-secondary), var(--border-light));
+  padding: var(--space-4xl) var(--space-2xl);
+  border-radius: var(--radius-lg);
+}
+.customer-promise h2 { color: var(--primary-dark); }
+.customer-promise p { max-width: 700px; margin: 0 auto var(--space-xl); }

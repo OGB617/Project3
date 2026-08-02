@@ -1,0 +1,166 @@
+/* ================================================
+   ORDER CANCELLED PAGE
+   ================================================ */
+
+.order-cancelled-container {
+  max-width: 800px;
+  margin: var(--space-3xl) auto;
+  padding: var(--space-2xl);
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  text-align: center;
+}
+
+.order-cancelled-container section {
+  text-align: left;
+}
+
+/* Cancelled Message */
+.cancelled-message {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.cancelled-icon {
+  width: 80px;
+  height: 80px;
+  background: var(--error);
+  color: white;
+  font-size: 2.5rem;
+  line-height: 80px;
+  border-radius: 50%;
+  margin: 0 auto var(--space-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 20px rgba(192, 57, 43, 0.2);
+}
+
+.cancelled-message h2 {
+  color: var(--error);
+  font-size: 2.2rem;
+  margin-bottom: var(--space-sm);
+}
+
+.cancelled-message p {
+  color: var(--text-secondary);
+  font-size: 1.1rem;
+  margin-bottom: var(--space-xs);
+}
+
+hr {
+  margin: var(--space-xl) 0;
+  border-top: 1px solid var(--border);
+}
+
+section h3 {
+  font-size: 1.4rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-lg);
+}
+
+/* Common Info Layout */
+.order-details p,
+.refund-information p,
+.cancellation-reason p,
+.important-note p,
+.support-section p {
+  margin-bottom: var(--space-sm);
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.order-details strong,
+.refund-information strong,
+.cancellation-reason strong,
+.important-note strong {
+  color: var(--text-primary);
+  margin-right: var(--space-xs);
+  display: inline-block;
+  min-width: 170px;
+}
+
+.cancelled {
+  background: var(--error-light);
+  color: var(--error);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Cancelled Items */
+.item {
+  display: flex;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+  padding: var(--space-md);
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  opacity: 0.8;
+}
+
+.item:last-child {
+  margin-bottom: 0;
+}
+
+.item img {
+  width: 100px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  filter: grayscale(100%);
+}
+
+.item-details h4 {
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  margin-bottom: var(--space-xs);
+  text-decoration: line-through;
+}
+
+.item-details p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+/* Action Buttons */
+.next-actions .action-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-md);
+}
+
+.next-actions .btn {
+  width: 100%;
+}
+
+.support-section {
+  text-align: center;
+}
+
+.support-section .btn {
+  margin-top: var(--space-md);
+}
+
+@media (max-width: 600px) {
+  .item {
+    flex-direction: column;
+  }
+  
+  .item img {
+    width: 100%;
+    height: auto;
+  }
+  
+  .order-details strong,
+  .refund-information strong,
+  .cancellation-reason strong,
+  .important-note strong {
+    display: block;
+    margin-bottom: 4px;
+  }
+}

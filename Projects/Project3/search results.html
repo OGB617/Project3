@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Search Results | Naa Dede's Closet</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="search-results.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">
+        <h1>Naa Dede's Closet</h1>
+      </div>
+
+      <form action="search-results.html" method="GET">
+        <input
+          type="search"
+          name="search"
+          placeholder="Search dresses..."
+          required
+        />
+
+        <button type="submit">Search</button>
+      </form>
+
+      <nav>
+        <a href="project index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart</a>
+        <a href="account.html">Account</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="search-heading">
+        <h2>Search Results</h2>
+
+        <p>
+          Showing products matching:
+          <strong>"Summer Dress"</strong>
+        </p>
+      </section>
+
+      <section class="search-results">
+        <article class="product-card">
+          <img src="images/product1.jpg" alt="Ladies Floral Dress" />
+
+          <h3>Floral Maxi Dress</h3>
+
+          <p class="price">GH₵220</p>
+
+          <p>Elegant floral ladies dress.</p>
+
+          <p class="stock in-stock">In Stock</p>
+
+          <a href="product.html"> View Product </a>
+        </article>
+
+        <article class="product-card">
+          <img src="NDC_D6.JPG" alt="Ladies Office Dress" />
+
+          <h3>Office Pencil Dress</h3>
+
+          <p class="price">GH₵280</p>
+
+          <p>Perfect for business occasions.</p>
+
+          <p class="stock low-stock">Only 2 Left</p>
+
+          <a href="product.html"> View Product </a>
+        </article>
+
+        <article class="product-card">
+          <img src="images/product3.jpg" alt="Evening Dress" />
+
+          <h3>Luxury Evening Gown</h3>
+
+          <p class="price">GH₵450</p>
+
+          <p>Premium ladies evening wear.</p>
+
+          <p class="stock out-stock">Out of Stock</p>
+
+          <a href="product.html"> View Product </a>
+        </article>
+      </section>
+
+      <section class="no-results">
+        <!-- Display this section only when nothing is found -->
+
+        <h2>No Results Found</h2>
+
+        <p>Sorry, we couldn't find any products matching your search.</p>
+
+        <a href="shop.html"> Continue Shopping </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Naa Dede's Closet. All Rights Reserved.</p>
+    </footer>
+
+    <script src="search-results.js"></script>
+  </body>
+</html>

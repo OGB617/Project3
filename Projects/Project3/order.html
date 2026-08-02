@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Review | Naa Dede's CLoset</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/order.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <script src="order.js" defer></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="logo">
+        <a href="project index.html">
+          <img src="NDC_LG.JPG" alt="Ladies Fashion Store Logo" />
+        </a>
+      </div>
+
+      <nav class="navbar">
+        <ul>
+          <li>
+            <a href="project index.html">Home</a>
+          </li>
+
+          <li>
+            <a href="shop.html">Shop</a>
+          </li>
+
+          <li>
+            <a href="new-arrivals.html">New Arrivals</a>
+          </li>
+
+          <li>
+            <a href="wishlist.html">Wishlist</a>
+          </li>
+
+          <li>
+            <a href="cart.html">Cart</a>
+          </li>
+
+          <li>
+            <a href="account.html">My Account</a>
+          </li>
+
+          <li>
+            <a href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header-icons">
+        <a href="search.html">
+          <i class="fas fa-search"></i>
+        </a>
+
+        <a href="wishlist.html">
+          <i class="fas fa-heart"></i>
+        </a>
+
+        <a href="cart.html">
+          <i class="fas fa-shopping-cart"></i>
+        </a>
+
+        <a href="account.html">
+          <i class="fas fa-user-circle"></i>
+        </a>
+      </div>
+    </header>
+
+    <section class="page-banner">
+      <h1>Review Your Order</h1>
+
+      <p>
+        Carefully review your items and delivery information before proceeding
+        to payment.
+      </p>
+    </section>
+
+    <main class="order-container">
+      <section class="order-summary">
+        <h2>Order Summary</h2>
+
+        <div class="order-item">
+          <div class="product-image">
+            <img src="NDC_D2.JPG" alt="Elegant Ladies Dress" />
+          </div>
+
+          <div class="product-details">
+            <h3>Elegant Ladies Dress</h3>
+
+            <p><strong>Product ID:</strong> LD-1001</p>
+
+            <p><strong>Size:</strong> Medium (M)</p>
+
+            <p><strong>Colour:</strong> Wine Red</p>
+
+            <p><strong>Quantity:</strong> 1</p>
+
+            <p><strong>Unit Price:</strong> GH₵250.00</p>
+
+            <p><strong>Subtotal:</strong> GH₵250.00</p>
+
+            <p class="stock available">
+              <i class="fas fa-check-circle"></i>
+              In Stock
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="price-summary">
+        <h2>Price Summary</h2>
+
+        <table>
+          <tr>
+            <td>Products Total</td>
+            <td>GH₵250.00</td>
+          </tr>
+
+          <tr>
+            <td>Delivery Fee</td>
+            <td>GH₵25.00</td>
+          </tr>
+
+          <tr>
+            <td>Discount</td>
+            <td>GH₵0.00</td>
+          </tr>
+
+          <tr>
+            <td>Tax</td>
+            <td>GH₵0.00</td>
+          </tr>
+
+          <tr class="grand-total">
+            <td><strong>Grand Total</strong></td>
+
+            <td><strong>GH₵275.00</strong></td>
+          </tr>
+        </table>
+      </section>
+
+      <section class="delivery-information">
+        <h2>Delivery Information</h2>
+
+        <p>
+          <strong>Delivery Method:</strong>
+          Standard Store Delivery
+        </p>
+
+        <p>
+          <strong>Estimated Delivery:</strong>
+          2–5 Business Days
+        </p>
+
+        <p>
+          <strong>Delivery Destination:</strong>
+          Customer Address
+        </p>
+
+        <p>
+          <strong>Delivery Fee:</strong>
+          GH₵25.00
+        </p>
+
+        <div class="delivery-note">
+          <i class="fas fa-truck"></i>
+
+          <p>
+            Your order will be carefully packaged before dispatch. Delivery
+            updates will be sent through Email and SMS.
+          </p>
+        </div>
+      </section>
+      <section class="customer-information">
+        <h2>Customer Information</h2>
+
+        <div class="customer-details">
+          <p>
+            <strong>Full Name:</strong>
+            <span id="customerName">Customer Name</span>
+          </p>
+
+          <p>
+            <strong>Email:</strong>
+            <span id="customerEmail">customer@example.com</span>
+          </p>
+
+          <p>
+            <strong>Phone:</strong>
+            <span id="customerPhone">+233 XX XXX XXXX</span>
+          </p>
+
+          <p>
+            <strong>Delivery Address:</strong>
+            <span id="customerAddress">Customer Delivery Address</span>
+          </p>
+
+          <p>
+            <strong>Region:</strong>
+            <span id="customerRegion">Greater Accra</span>
+          </p>
+        </div>
+      </section>
+
+      <section class="payment-summary">
+        <h2>Payment Method</h2>
+
+        <div class="payment-method">
+          <img src="images/payment/mobile-money.png" alt="Mobile Money" />
+
+          <div>
+            <h3>Mobile Money</h3>
+
+            <p>Payment will be completed on the next page.</p>
+
+            <p><strong>Amount to Pay:</strong> GH₵275.00</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="order-notes">
+        <h2>Delivery Instructions (Optional)</h2>
+
+        <textarea
+          rows="5"
+          placeholder="Example: Call me before delivery or leave the package with security."
+        ></textarea>
+      </section>
+
+      <section class="terms">
+        <label>
+          <input type="checkbox" required />
+
+          I have reviewed my order and agree to the store's Terms & Conditions
+          and Return Policy.
+        </label>
+      </section>
+
+      <section class="order-actions">
+        <a href="checkout.html" class="btn secondary-btn">
+          <i class="fas fa-arrow-left"></i>
+          Back to Checkout
+        </a>
+
+        <a href="payment.html" class="btn primary-btn">
+          Proceed to Payment
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-about">
+          <h3>Ladies Fashion Store</h3>
+
+          <p>
+            Premium online shopping for ladies' fashion with secure Mobile Money
+            payments and reliable delivery services.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+
+          <ul>
+            <li><a href="project index.html">Home</a></li>
+
+            <li><a href="shop.html">Shop</a></li>
+
+            <li><a href="contact.html">Contact Us</a></li>
+
+            <li><a href="return.html">Returns</a></li>
+
+            <li><a href="track-order.html">Track Order</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-support">
+          <h3>Customer Support</h3>
+
+          <p>Email: support@naadedescloset.com</p>
+
+          <p>SMS Support: +233 53 182 0992</p>
+
+          <p>Business Hours: Monday - Saturday, 8:00 AM - 6:00 PM</p>
+        </div>
+      </div>
+
+      <hr />
+
+      <p class="copyright">
+        &copy; 2026 Naa Dede's Closet. All Rights Reserved.
+      </p>
+    </footer>
+  </body>
+</html>

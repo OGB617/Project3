@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device, initial-scale=1.0" />
+    <title>Mobile Money Paymentn | Naa Dede's Closet</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="payment.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h2>Naa Dede's Closet</h2>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="project index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="wishlist.html">Wishlist</a></li>
+          <li><a href="cart.htmk">Cart</a></li>
+          <li><a href="order.html">Orders</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section class="page-title">
+      <h1>Secure Mobile Money Payment</h1>
+      <p>Review your and complete payment securely.</p>
+    </section>
+    <section class="payment-summary">
+      <h2>Order Summary</h2>
+      <div class="summary-box">
+        <div class="summary-row">
+          <span>Product Total </span>
+          <span id="subtotal"> GH₵610.00 </span>
+        </div>
+        <div class="summary-row">
+          <span>Delivery Fee </span>
+          <span id="deliveryFee"> Calculated from Checkout </span>
+        </div>
+        <div class="summary-row">
+          <span> Platform Service Charge </span>
+          <span id="platformFee"> GH₵10.00 </span>
+        </div>
+        <hr />
+        <div class="summary-row total">
+          <strong>Grand Total</strong>
+          <strong id="garndTotal"> Waiting for Checkbout Confirmation </strong>
+        </div>
+      </div>
+    </section>
+    <section class="delivery-details">
+      <h2>Delivery Details</h2>
+      <div class="delivery-box">
+        <p>
+          <strong>Region:</strong>
+          <span id="deliveryRegion"> Selected at Checkout </span>
+        </p>
+        <p>
+          <strong>Town / City</strong>
+          <span id="deliveryCity"> Selected at Checkout </span>
+        </p>
+        <p>
+          <strong>Delivery Address:</strong>
+          <span id="deliveryAddress"> Confirmed at Checkout </span>
+        </p>
+        <p>
+          <strong>Estimated Delivery Fee:</strong>
+          <span id="deliveryCharge"> Waiting For Calculation </span>
+        </p>
+      </div>
+    </section>
+    <section class="payment-notice">
+      <div class="notice-box">
+        <h3>Payment Information</h3>
+        <p>
+          Please verify your oredr details carefully before proceeding.Remember
+          to use your name as reference during payment procedure.
+        </p>
+        <p>
+          The amount hsown above already includes your calculated delivery fee
+          and platform service charge.
+        </p>
+        <p>
+          Once payment has been completed successfully,you will receive
+          confirmationby Email, SMS or via WhatsApp.
+        </p>
+      </div>
+    </section>
+    <section class="payment-section">
+      <h2>Choose Your Mobile Money Network</h2>
+      <p>
+        Select the Mobile Money network you will use to complete your payment.
+      </p>
+      <div class="payment-networks">
+        <label clas="network-card">
+          <input type="radio" name="network" value="MTN" required />
+          <img src="----------" alt="MTN Mobile Money" />
+          <span>MTN Mobile Money</span>
+        </label>
+        <label clas="network-card">
+          <input type="radio" name="network" value="Telecel" />
+          <img src="----------" alt="Telecel Cash" />
+          <span>Telecel Cash</span>
+        </label>
+        <label clas="network-card">
+          <input type="radio" name="network" value="AirtelTigo Money" />
+          <img src="----------" alt="AirtelTigo Money" />
+          <span>AirtelTigo Money</span>
+        </label>
+      </div>
+    </section>
+    <section class="payment-section">
+      <h2>Payment Details</h2>
+      <form class="payment-form">
+        <div class="form-group">
+          <label for="accountName"> Mobile Money Account Name </label>
+          <input
+            type="text"
+            id="accountName"
+            palceholder="Enter account name"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label for="mobileNumber"> Mobile Money Number </label>
+          <input
+            type="tel"
+            id="mobileNumber"
+            palceholder="**********"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label> Amount to Pay </label>
+          <input
+            type="text"
+            id="paymentAmount"
+            value="Waiting for Checkbout calculation"
+            readonly
+          />
+        </div>
+        <div class="form-group">
+          <label>
+            <input type="chechbox" reqiured />
+            I confirm that the information provided is correct.
+          </label>
+        </div>
+        <button type="submit" class="pay-button">
+          <i class="fa-solid fa-lock"></i>
+          Pay Now
+        </button>
+      </form>
+    </section>
+    <section class="payment-section">
+      <h2>Payment Instructions</h2>
+      <ol>
+        <li>Confirm your order summary.</li>
+        <li>Select your Mobile Money Network.</li>
+        <li>Enter your Mobile Money account details.</li>
+        <li>Click<strong>Pay Now</strong></li>
+        <li>Approve the payment prompt on your device</li>
+      </ol>
+    </section>
+    <section class="payment-status">
+      <h2>Payment Status</h2>
+      <div class="status-card">
+        <div id="paymentStatus">
+          <i class="fa-solid fa-hourglass-half"></i>
+          <h3>Waiting for Payment</h3>
+          <p>Complete your Mobile Money payment to continue.</p>
+        </div>
+      </div>
+    </section>
+    <section class="notification-section">
+      <h2>Order Notifications</h2>
+      <div class="notification-box">
+        <p>After a successful payment you will receive:</p>
+        <ul>
+          <li>✓ Order Comfirmation Email</li>
+          <li>✓ SMS Confirmation</li>
+          <li>✓ Payment receipt</li>
+          <li>✓ Delivery Updates</li>
+        </ul>
+      </div>
+    </section>
+    <scetion class="security-section">
+      <h2>Secure Payment</h2>
+      <div class="security-box">
+        <p>
+          <i class="fa-solid fa-lock"></i>
+          Your payment information is protected using secure encryption.
+        </p>
+        <p>
+          Mobile Money PINs are entered only in your device during payment
+          approval
+        </p>
+        <p>We <strong>do not</strong> store your Mobile Money PIN.</p>
+      </div>
+    </scetion>
+    <section class="important-notice">
+      <h2>Impotant Information</h2>
+      <div class="notive-box">
+        <p>
+          ✓ Please ensure your Mobile Money wallet has sufficient fundsbefore
+          paying.
+        </p>
+        <p>✓Delivery is available only within:</p>
+        <ul>
+          <li>Greater Accra Region</li>
+          <li>Eastern Region</li>
+          <li>Central Region</li>
+        </ul>
+        <p>
+          ✓ Delivery charges are calculagted automatically based on your
+          confirmed delivery location.
+        </p>
+      </div>
+    </section>
+    <scetion class="support-section">
+      <h2>Need Help?</h2>
+      <div class="support-box">
+        <p>
+          If you experience any payment problems,please contact our customer
+          support team.
+        </p>
+        <p>Email:support@naadedescloset.com</p>
+        <p>+233 53 182 0992</p>
+      </div>
+    </scetion>
+    <footer>
+      <div class="footer-content">
+        <p>© 2026 Naa Dede's Closet.All Rights Observed.</p>
+      </div>
+    </footer>
+    <script src="payment.js"></script>
+  </body>
+</html>

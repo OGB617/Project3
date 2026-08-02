@@ -1,0 +1,50 @@
+/* terms.css */
+.terms-banner {
+  background: linear-gradient(135deg, var(--bg-dark-alt), var(--primary));
+  color: var(--text-light);
+  text-align: center;
+  padding: var(--space-4xl) var(--space-2xl);
+  margin-bottom: var(--space-3xl);
+}
+.terms-banner h2 { color: var(--secondary); font-size: 2.5rem; }
+.terms-banner p { color: rgba(255,255,255,0.8); }
+
+.terms-introduction, .terms-section, .customer-responsibilities, .account-rules, .service-changes, .terms-contact {
+  max-width: 800px;
+  margin: 0 auto var(--space-3xl);
+  padding: 0 var(--space-2xl);
+}
+
+.terms-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-xl);
+}
+.terms-card {
+  background: var(--bg-card);
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border-top: 4px solid var(--secondary);
+}
+.terms-card i { font-size: 2rem; color: var(--primary); margin-bottom: var(--space-md); }
+.terms-card h2 { font-size: 1.25rem; margin-bottom: var(--space-sm); }
+.terms-card ul { margin-left: var(--space-lg); list-style: disc; color: var(--text-secondary); }
+.terms-card li { margin-bottom: var(--space-xs); }
+
+.customer-responsibilities, .account-rules, .service-changes {
+  background: var(--bg-secondary);
+  padding: var(--space-2xl);
+  border-radius: var(--radius-md);
+}
+.customer-responsibilities ul { margin-left: var(--space-lg); list-style: circle; color: var(--text-secondary); margin-top: var(--space-md); }
+.customer-responsibilities li { margin-bottom: var(--space-xs); }
+
+.terms-contact {
+  text-align: center;
+  padding: var(--space-3xl) var(--space-2xl);
+  background: var(--bg-card);
+  border: 1px dashed var(--primary-light);
+  border-radius: var(--radius-lg);
+}
+.terms-contact p { margin-bottom: var(--space-xl); }
